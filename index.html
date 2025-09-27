@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Quote Explorer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Quote Explorer</h1>
+
+  <!-- Search Section -->
+  <div id="search-container">
+    <input type="text" id="search-input" placeholder="Search quotes (e.g. life, success)">
+    <button id="search-btn">Search</button>
+  </div>
+
+  <!-- Quote Section -->
+  <div id="quote-box">
+    <p id="quote">Loading quote...</p>
+    <p id="author"></p>
+    <p id="error"></p>
+  </div>
+
+  <!-- Action Buttons -->
+  <div id="buttons">
+    <button id="new-quote">New Quote</button>
+    <button id="copy-quote">Copy Quote</button>
+    <button id="retry">Retry</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
